@@ -1,0 +1,16 @@
+[
+  {
+    "Rules": [
+      {
+        "ResourceType": "index",
+      "Resource": ["index/cyber-demo/*"],
+      "Permission": ["aoss:CreateIndex","aoss:WriteDocument","aoss:ReadDocument","aoss:UpdateIndex"]
+      },
+      { "ResourceType": "collection",
+        "Resource": ["collection/cyber-demo"],
+        "Permission": ["aoss:DescribeCollectionItems","aoss:UpdateCollectionItems"]
+      }
+    ],
+    "Principal": ["arn:aws:iam::<ACCOUNT_ID>:role/<YourRole>"]
+  }
+]

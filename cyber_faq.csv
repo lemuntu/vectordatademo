@@ -1,0 +1,11 @@
+faq_id,question,product,answer
+101,How do I configure SSO with Okta?,Email Security,"Use SAML 2.0, set ACS and Entity ID per tenant, upload Okta metadata, and map NameID to user email."
+102,What is DMARC and why is it important?,Email Security,DMARC enforces alignment between SPF/DKIM and 'From' domain to prevent spoofing; monitor reports before enforcing.
+103,How to tune EDR to reduce false positives?,Endpoint Protection (EDR),"Whitelist known-good hashes and paths, use behavioral rules with context, and review weekly suppression lists."
+104,What are best practices for API rate limiting?,API Security,"Throttle per client/app, set burst and sustained rates, and block IPs that exceed thresholds repeatedly."
+105,How to onboard TAXII threat feeds?,Threat Intelligence,"Use TAXII client, normalize IoCs to STIX, tag with TLP, and set expiration policies."
+106,How do I set up site-to-site VPN?,Cloud Firewall,"Create IPsec with strong ciphers, enable PFS, and configure DPD; monitor tunnel health in NOC dashboard."
+107,How to build phishing response automation?,Email Security,"Use SOAR to quarantine, notify users, reset creds, and open Jira; include human approval for mass actions."
+108,How to export logs to SIEM?,Multiple,"Forward via Beats/Fluent Bit, map to ECS, include correlation IDs for tracing across services."
+109,What are common SSO troubleshooting steps?,Email Security,"Check certificate validity, clock sync, NameID format, and audience restriction."
+110,What is SASE versus SWG?,SASE,"SASE unifies SWG, ZTNA, CASB, and FWaaS delivered via cloud PoPs with identity-driven policies."

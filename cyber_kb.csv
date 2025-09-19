@@ -1,0 +1,21 @@
+doc_id,title,category,product,tags,text
+1,SSO Setup Guide for Email Security,howto,Email Security,"sso,saml,idp","To configure SSO for the Email Security Gateway, enable SAML, upload IdP metadata (Okta/Azure AD), set ACS URL, and map attributes for user email and role. Validate with SP-initiated login and enforce MFA at IdP."
+2,Incident Response Runbook - Phishing,runbook,Email Security,"phishing,ir,soar",Upon phishing alert: (1) Isolate affected inboxes; (2) search and quarantine related messages; (3) enable forensic logging; (4) reset credentials; (5) review DMARC reports; (6) document and close with lessons learned.
+3,DMARC/SPF/DKIM Configuration,howto,Email Security,"dmarc,spf,dkim","Publish SPF include for outbound gateways, enable DKIM signing, and create DMARC policy starting with p=none; monitor rua; move to quarantine/reject after 2–4 weeks of clean reports."
+4,Cloud Firewall Zero-Trust Policy,reference,Cloud Firewall,"ztna,policy",Default deny; allow by identity and device posture. Segment by app; enforce L7 inspection; log to SIEM; review every 90 days.
+5,Endpoint Protection (EDR) Tuning,howto,Endpoint Protection (EDR),"edr,tuning,siem","Baseline noise, write detection suppressions with justification, and forward high-confidence detections to SOAR for automated containment."
+6,Threat Intelligence Feeds Onboarding,howto,Threat Intelligence,"misp,stix,taxii","Integrate TAXII feeds, normalize to STIX 2.1, dedupe by indicator + time window, and tag with TLP; expire IoCs after 30 days unless sighted."
+7,API Security Hardening Checklist,checklist,API Security,"owasp,rate-limit","Require OAuth2/OIDC, rotate secrets, enforce schema validation, rate-limit per client, and log all 4xx/5xx with correlation IDs."
+8,Secure Web Gateway Categories,reference,Secure Web Gateway,"url-filtering,ssl",Enable SSL inspection for high-risk categories; bypass banking/healthcare; enforce acceptable use; export logs to S3 for retention.
+9,DLP Policy Templates,reference,DLP,"dlp,pii,regex",Start with templates for PII/PCI/PHI; set low thresholds in staging; monitor false positives; enable EDM for internal data sets.
+10,SIEM Integration (Wazuh),howto,SIEM,"wazuh,elk,beats","Ship logs via Filebeat/Winlogbeat, map fields to ECS, and create correlation rules for brute force + malware beaconing combos."
+11,SSO Troubleshooting,troubleshooting,Email Security,"sso,certs,clock-skew","Common issues: certificate mismatch, clock skew >5 min, incorrect NameID. Use SAML tracer to inspect assertions."
+12,Quarantine Workflow,howto,Email Security,"quarantine,review","Define roles for quarantine reviewers, retention of 14 days, and auto-release for low-confidence spam after 24 hours."
+13,Firewall Site-to-Site VPN,howto,Cloud Firewall,"vpn,ipsec",Create IKEv2 with AES256-GCM; PFS group 14; set dead peer detection; rotate PSKs quarterly or move to certificate-based auth.
+14,Zero Downtime Upgrades - EDR Agent,runbook,Endpoint Protection (EDR),"upgrade,staged",Roll out in rings: IT → pilot → 10% → 50% → 100%; auto-rollback on crash >1%; monitor via health dashboard.
+15,Email Authentication FAQ,faq,Email Security,"spf,dkim,dmarc",SPF checks envelope sender; DKIM signs headers; DMARC aligns domains and enforces policy (none/quarantine/reject).
+16,Threat Hunting Playbook - DNS,playbook,Threat Intelligence,"dns,beaconing","Hunt for periodic DNS queries, NXDOMAIN spikes, and DGA patterns. Pivot on rare subdomains per host."
+17,API Gateway Rate Limiting Patterns,reference,API Security,"throttle,burst","Set burst=100, rate=50rps defaults; per-route overrides for login and payment endpoints."
+18,Secure Web Gateway PAC File Tips,howto,Secure Web Gateway,"pac,proxy","Serve PAC over HTTPS, signed; fall back to direct for internal domains; maintain allowlist for update servers."
+19,DLP Endpoint vs Network,reference,DLP,"endpoint,network","Use endpoint DLP for egress (USB, print); network DLP for email/web exfiltration; combine with CASB for SaaS."
+20,Ransomware Response Cheat Sheet,runbook,Endpoint Protection (EDR),"ransomware,ir","Isolate hosts, disable SMB, collect volatile memory, restore from immutable backups, perform password rotation, notify legal/PR."

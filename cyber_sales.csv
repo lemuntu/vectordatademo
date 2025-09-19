@@ -1,0 +1,41 @@
+customer,industry,region,product,dealsize,date,sales_rep,status
+Acme Bank,Finance,North America,Email Security Gateway,120000,2025-01-15,Alice,Closed-Won
+HealthFirst,Healthcare,Europe,Endpoint Protection (EDR),90000,2025-02-10,Bob,Closed-Won
+TechGlobal,Technology,Asia,Threat Intelligence,150000,2025-02-18,Carol,Closed-Won
+SecureNet,Government,North America,Cloud Firewall,200000,2025-03-02,Dave,Closed-Won
+MediTrust,Healthcare,North America,Email Security Gateway,60000,2025-03-12,Eve,Closed-Won
+RetailPro,Retail,South America,Secure Web Gateway,55000,2025-03-20,Alice,Closed-Lost
+GreenPower,Energy,Europe,SASE,175000,2025-03-29,Bob,Closed-Won
+SkyLogix,Logistics,Asia,Phishing Defense,40000,2025-04-04,Carol,Closed-Won
+GovShield,Government,Europe,DMARC & SPF Suite,80000,2025-04-15,Dave,Closed-Won
+MediPlus,Healthcare,Asia,API Security,95000,2025-04-21,Eve,Closed-Won
+FinCore,Finance,North America,DLP,130000,2025-05-02,Alice,Closed-Won
+CloudiFy,Technology,Europe,Email Security Gateway,70000,2025-05-10,Bob,Closed-Lost
+AutoSure,Automotive,North America,Endpoint Protection (EDR),110000,2025-05-19,Carol,Closed-Won
+PharmaNova,Healthcare,Europe,Threat Intelligence,160000,2025-05-23,Dave,Closed-Won
+EduWorld,Education,North America,Secure Web Gateway,45000,2025-06-01,Eve,Closed-Won
+AeroTrust,Aerospace,Asia,Cloud Firewall,210000,2025-06-09,Alice,Closed-Won
+BankOne,Finance,Europe,Phishing Defense,50000,2025-06-15,Bob,Closed-Won
+SafeHome,Consumer,North America,API Security,65000,2025-06-20,Carol,Closed-Lost
+Medicus,Healthcare,South America,DLP,60000,2025-06-27,Dave,Closed-Won
+CyberMart,Retail,Asia,SASE,140000,2025-07-03,Eve,Closed-Won
+TransVault,Transportation,North America,Email Security Gateway,125000,2025-07-12,Alice,Closed-Won
+HedgeStone,Finance,Europe,Cloud Firewall,190000,2025-07-18,Bob,Closed-Won
+ByteWorks,Technology,North America,Endpoint Protection (EDR),105000,2025-07-23,Carol,Closed-Lost
+CityGov,Government,Asia,Threat Intelligence,170000,2025-08-01,Dave,Closed-Won
+HealthLab,Healthcare,North America,Phishing Defense,72000,2025-08-06,Eve,Closed-Won
+InsureCo,Insurance,Europe,API Security,98000,2025-08-12,Alice,Closed-Won
+UniSphere,Education,Asia,Secure Web Gateway,52000,2025-08-17,Bob,Closed-Won
+SteelCore,Manufacturing,North America,DLP,118000,2025-08-25,Carol,Closed-Won
+GovWorks,Government,Europe,DMARC & SPF Suite,88000,2025-09-02,Dave,Closed-Won
+MediCarePlus,Healthcare,North America,Endpoint Protection (EDR),115000,2025-09-05,Eve,Closed-Won
+CryptoBank,Finance,Asia,API Security,102000,2025-09-07,Alice,Closed-Won
+RetailX,Retail,Europe,Email Security Gateway,68000,2025-09-10,Bob,Closed-Lost
+SkyNetics,Aerospace,North America,Cloud Firewall,205000,2025-09-12,Carol,Closed-Won
+BioHealth,Healthcare,Europe,Threat Intelligence,162000,2025-09-14,Dave,Closed-Won
+StreamHub,Media,North America,SASE,145000,2025-09-16,Eve,Closed-Won
+AgriPlus,Agriculture,Asia,DLP,95000,2025-09-17,Alice,Closed-Won
+TechBridge,Technology,Europe,Endpoint Protection (EDR),108000,2025-09-18,Bob,Closed-Won
+CityEdu,Education,North America,Secure Web Gateway,48000,2025-09-18,Carol,Closed-Won
+FinEdge,Finance,Europe,Phishing Defense,74000,2025-09-18,Dave,Closed-Won
+MediServe,Healthcare,North America,API Security,99000,2025-09-18,Eve,Closed-Won
